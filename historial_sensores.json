@@ -1,0 +1,4470 @@
+{
+  "lecturas": [
+    {
+      "id": 1,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.3,
+      "timestamp": "2026-06-29T22:07:04.736Z"
+    },
+    {
+      "id": 2,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.9,
+      "timestamp": "2026-06-29T22:07:07.736Z"
+    },
+    {
+      "id": 3,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.5,
+      "timestamp": "2026-06-29T22:07:10.742Z"
+    },
+    {
+      "id": 4,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.4,
+      "timestamp": "2026-06-29T22:07:13.745Z"
+    },
+    {
+      "id": 5,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.5,
+      "timestamp": "2026-06-29T22:07:16.749Z"
+    },
+    {
+      "id": 6,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.7,
+      "timestamp": "2026-06-29T22:07:19.759Z"
+    },
+    {
+      "id": 7,
+      "sensor_id": "Sensor_Caldera01",
+      "temperatura": 75.3,
+      "timestamp": "2026-06-29T22:07:21.418Z"
+    },
+    {
+      "id": 8,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.7,
+      "timestamp": "2026-06-29T22:07:22.762Z"
+    },
+    {
+      "id": 9,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.1,
+      "timestamp": "2026-06-29T22:07:25.767Z"
+    },
+    {
+      "id": 10,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.9,
+      "timestamp": "2026-06-29T22:07:28.772Z"
+    },
+    {
+      "id": 11,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.1,
+      "timestamp": "2026-06-29T22:07:31.773Z"
+    },
+    {
+      "id": 12,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.5,
+      "timestamp": "2026-06-29T22:07:34.774Z"
+    },
+    {
+      "id": 13,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.9,
+      "timestamp": "2026-06-29T22:07:37.781Z"
+    },
+    {
+      "id": 14,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65,
+      "timestamp": "2026-06-29T22:07:40.796Z"
+    },
+    {
+      "id": 15,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.3,
+      "timestamp": "2026-06-29T22:07:43.808Z"
+    },
+    {
+      "id": 16,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.8,
+      "timestamp": "2026-06-29T22:07:46.819Z"
+    },
+    {
+      "id": 17,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.5,
+      "timestamp": "2026-06-29T22:07:49.828Z"
+    },
+    {
+      "id": 18,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.4,
+      "timestamp": "2026-06-29T22:07:52.835Z"
+    },
+    {
+      "id": 19,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.3,
+      "timestamp": "2026-06-29T22:07:55.849Z"
+    },
+    {
+      "id": 20,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.9,
+      "timestamp": "2026-06-29T22:07:58.851Z"
+    },
+    {
+      "id": 21,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74,
+      "timestamp": "2026-06-29T22:08:01.851Z"
+    },
+    {
+      "id": 22,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.7,
+      "timestamp": "2026-06-29T22:08:04.859Z"
+    },
+    {
+      "id": 23,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.3,
+      "timestamp": "2026-06-29T22:08:07.864Z"
+    },
+    {
+      "id": 24,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.7,
+      "timestamp": "2026-06-29T22:08:10.870Z"
+    },
+    {
+      "id": 25,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.5,
+      "timestamp": "2026-06-29T22:08:13.874Z"
+    },
+    {
+      "id": 26,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.9,
+      "timestamp": "2026-06-29T22:08:16.884Z"
+    },
+    {
+      "id": 27,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.9,
+      "timestamp": "2026-06-29T22:08:19.899Z"
+    },
+    {
+      "id": 28,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.3,
+      "timestamp": "2026-06-29T22:08:22.907Z"
+    },
+    {
+      "id": 29,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.2,
+      "timestamp": "2026-06-29T22:08:25.910Z"
+    },
+    {
+      "id": 30,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.1,
+      "timestamp": "2026-06-29T22:08:28.917Z"
+    },
+    {
+      "id": 31,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.9,
+      "timestamp": "2026-06-29T22:08:31.923Z"
+    },
+    {
+      "id": 32,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.1,
+      "timestamp": "2026-06-29T22:08:34.931Z"
+    },
+    {
+      "id": 33,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.9,
+      "timestamp": "2026-06-29T22:08:37.944Z"
+    },
+    {
+      "id": 34,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.2,
+      "timestamp": "2026-06-29T22:08:40.953Z"
+    },
+    {
+      "id": 35,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.4,
+      "timestamp": "2026-06-29T22:08:43.953Z"
+    },
+    {
+      "id": 36,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.4,
+      "timestamp": "2026-06-29T22:08:46.959Z"
+    },
+    {
+      "id": 37,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.8,
+      "timestamp": "2026-06-29T22:08:49.961Z"
+    },
+    {
+      "id": 38,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83,
+      "timestamp": "2026-06-29T22:08:52.972Z"
+    },
+    {
+      "id": 39,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.7,
+      "timestamp": "2026-06-29T22:08:55.979Z"
+    },
+    {
+      "id": 40,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.9,
+      "timestamp": "2026-06-29T22:08:58.991Z"
+    },
+    {
+      "id": 41,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.3,
+      "timestamp": "2026-06-29T22:09:02.004Z"
+    },
+    {
+      "id": 42,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.9,
+      "timestamp": "2026-06-29T22:09:05.011Z"
+    },
+    {
+      "id": 43,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.6,
+      "timestamp": "2026-06-29T22:09:08.009Z"
+    },
+    {
+      "id": 44,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.6,
+      "timestamp": "2026-06-29T22:09:11.011Z"
+    },
+    {
+      "id": 45,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.7,
+      "timestamp": "2026-06-29T22:09:14.014Z"
+    },
+    {
+      "id": 46,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.4,
+      "timestamp": "2026-06-29T22:09:17.016Z"
+    },
+    {
+      "id": 47,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74,
+      "timestamp": "2026-06-29T22:09:20.016Z"
+    },
+    {
+      "id": 48,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.6,
+      "timestamp": "2026-06-29T22:09:23.016Z"
+    },
+    {
+      "id": 49,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.8,
+      "timestamp": "2026-06-29T22:09:26.020Z"
+    },
+    {
+      "id": 50,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.3,
+      "timestamp": "2026-06-29T22:09:29.023Z"
+    },
+    {
+      "id": 51,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.7,
+      "timestamp": "2026-06-29T22:09:32.034Z"
+    },
+    {
+      "id": 52,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.5,
+      "timestamp": "2026-06-29T22:09:35.039Z"
+    },
+    {
+      "id": 53,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.5,
+      "timestamp": "2026-06-29T22:09:38.040Z"
+    },
+    {
+      "id": 54,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.8,
+      "timestamp": "2026-06-29T22:09:41.046Z"
+    },
+    {
+      "id": 55,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.1,
+      "timestamp": "2026-06-29T22:09:44.057Z"
+    },
+    {
+      "id": 56,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.7,
+      "timestamp": "2026-06-29T22:09:47.074Z"
+    },
+    {
+      "id": 57,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.6,
+      "timestamp": "2026-06-29T22:09:50.088Z"
+    },
+    {
+      "id": 58,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.8,
+      "timestamp": "2026-06-29T22:09:53.091Z"
+    },
+    {
+      "id": 59,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.3,
+      "timestamp": "2026-06-29T22:09:56.092Z"
+    },
+    {
+      "id": 60,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.9,
+      "timestamp": "2026-06-29T22:09:59.104Z"
+    },
+    {
+      "id": 61,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.7,
+      "timestamp": "2026-06-29T22:10:02.105Z"
+    },
+    {
+      "id": 62,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.4,
+      "timestamp": "2026-06-29T22:10:05.123Z"
+    },
+    {
+      "id": 63,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.5,
+      "timestamp": "2026-06-29T22:10:08.119Z"
+    },
+    {
+      "id": 64,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.8,
+      "timestamp": "2026-06-29T22:10:11.133Z"
+    },
+    {
+      "id": 65,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.9,
+      "timestamp": "2026-06-29T22:10:14.143Z"
+    },
+    {
+      "id": 66,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.2,
+      "timestamp": "2026-06-29T22:10:17.147Z"
+    },
+    {
+      "id": 67,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.2,
+      "timestamp": "2026-06-29T22:10:20.161Z"
+    },
+    {
+      "id": 68,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.5,
+      "timestamp": "2026-06-29T22:10:23.160Z"
+    },
+    {
+      "id": 69,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.7,
+      "timestamp": "2026-06-29T22:10:26.176Z"
+    },
+    {
+      "id": 70,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.7,
+      "timestamp": "2026-06-29T22:10:29.180Z"
+    },
+    {
+      "id": 71,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.2,
+      "timestamp": "2026-06-29T22:10:32.180Z"
+    },
+    {
+      "id": 72,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.1,
+      "timestamp": "2026-06-29T22:10:35.190Z"
+    },
+    {
+      "id": 73,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.8,
+      "timestamp": "2026-06-29T22:10:38.206Z"
+    },
+    {
+      "id": 74,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.6,
+      "timestamp": "2026-06-29T22:10:41.206Z"
+    },
+    {
+      "id": 75,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.1,
+      "timestamp": "2026-06-29T22:10:44.220Z"
+    },
+    {
+      "id": 76,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.6,
+      "timestamp": "2026-06-29T22:10:47.231Z"
+    },
+    {
+      "id": 77,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.6,
+      "timestamp": "2026-06-29T22:10:50.241Z"
+    },
+    {
+      "id": 78,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.2,
+      "timestamp": "2026-06-29T22:10:53.251Z"
+    },
+    {
+      "id": 79,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.7,
+      "timestamp": "2026-06-29T22:10:56.264Z"
+    },
+    {
+      "id": 80,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.2,
+      "timestamp": "2026-06-29T22:10:59.264Z"
+    },
+    {
+      "id": 81,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.7,
+      "timestamp": "2026-06-29T22:11:02.264Z"
+    },
+    {
+      "id": 82,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74,
+      "timestamp": "2026-06-29T22:11:05.285Z"
+    },
+    {
+      "id": 83,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.2,
+      "timestamp": "2026-06-29T22:11:08.290Z"
+    },
+    {
+      "id": 84,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.6,
+      "timestamp": "2026-06-29T22:11:11.301Z"
+    },
+    {
+      "id": 85,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.4,
+      "timestamp": "2026-06-29T22:11:14.310Z"
+    },
+    {
+      "id": 86,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.5,
+      "timestamp": "2026-06-29T22:11:17.319Z"
+    },
+    {
+      "id": 87,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.2,
+      "timestamp": "2026-06-29T22:11:20.327Z"
+    },
+    {
+      "id": 88,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.5,
+      "timestamp": "2026-06-29T22:11:23.340Z"
+    },
+    {
+      "id": 89,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.2,
+      "timestamp": "2026-06-29T22:11:26.344Z"
+    },
+    {
+      "id": 90,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.4,
+      "timestamp": "2026-06-29T22:11:29.358Z"
+    },
+    {
+      "id": 91,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.2,
+      "timestamp": "2026-06-29T22:11:32.365Z"
+    },
+    {
+      "id": 92,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.3,
+      "timestamp": "2026-06-29T22:11:35.379Z"
+    },
+    {
+      "id": 93,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.8,
+      "timestamp": "2026-06-29T22:11:38.385Z"
+    },
+    {
+      "id": 94,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.5,
+      "timestamp": "2026-06-29T22:11:41.396Z"
+    },
+    {
+      "id": 95,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.4,
+      "timestamp": "2026-06-29T22:11:44.402Z"
+    },
+    {
+      "id": 96,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.1,
+      "timestamp": "2026-06-29T22:11:47.405Z"
+    },
+    {
+      "id": 97,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.9,
+      "timestamp": "2026-06-29T22:11:50.413Z"
+    },
+    {
+      "id": 98,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71,
+      "timestamp": "2026-06-29T22:11:53.416Z"
+    },
+    {
+      "id": 99,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.7,
+      "timestamp": "2026-06-29T22:11:56.424Z"
+    },
+    {
+      "id": 100,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.8,
+      "timestamp": "2026-06-29T22:11:59.433Z"
+    },
+    {
+      "id": 101,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.6,
+      "timestamp": "2026-06-29T22:12:02.437Z"
+    },
+    {
+      "id": 102,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75,
+      "timestamp": "2026-06-29T22:12:05.434Z"
+    },
+    {
+      "id": 103,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.5,
+      "timestamp": "2026-06-29T22:12:08.441Z"
+    },
+    {
+      "id": 104,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.4,
+      "timestamp": "2026-06-29T22:12:11.446Z"
+    },
+    {
+      "id": 105,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.9,
+      "timestamp": "2026-06-29T22:12:14.460Z"
+    },
+    {
+      "id": 106,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.9,
+      "timestamp": "2026-06-29T22:12:17.474Z"
+    },
+    {
+      "id": 107,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.5,
+      "timestamp": "2026-06-29T22:12:20.478Z"
+    },
+    {
+      "id": 108,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.7,
+      "timestamp": "2026-06-29T22:12:23.491Z"
+    },
+    {
+      "id": 109,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.9,
+      "timestamp": "2026-06-29T22:12:26.497Z"
+    },
+    {
+      "id": 110,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.9,
+      "timestamp": "2026-06-29T22:12:29.505Z"
+    },
+    {
+      "id": 111,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.4,
+      "timestamp": "2026-06-29T22:12:32.504Z"
+    },
+    {
+      "id": 112,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.1,
+      "timestamp": "2026-06-29T22:12:35.519Z"
+    },
+    {
+      "id": 113,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.5,
+      "timestamp": "2026-06-29T22:12:38.521Z"
+    },
+    {
+      "id": 114,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.6,
+      "timestamp": "2026-06-29T22:12:41.528Z"
+    },
+    {
+      "id": 115,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.1,
+      "timestamp": "2026-06-29T22:12:44.538Z"
+    },
+    {
+      "id": 116,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.9,
+      "timestamp": "2026-06-29T22:12:47.544Z"
+    },
+    {
+      "id": 117,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.7,
+      "timestamp": "2026-06-29T22:12:50.548Z"
+    },
+    {
+      "id": 118,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.3,
+      "timestamp": "2026-06-29T22:12:53.554Z"
+    },
+    {
+      "id": 119,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.6,
+      "timestamp": "2026-06-29T22:12:56.564Z"
+    },
+    {
+      "id": 120,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83,
+      "timestamp": "2026-06-29T22:12:59.569Z"
+    },
+    {
+      "id": 121,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.4,
+      "timestamp": "2026-06-29T22:13:02.573Z"
+    },
+    {
+      "id": 122,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77,
+      "timestamp": "2026-06-29T22:13:05.583Z"
+    },
+    {
+      "id": 123,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.8,
+      "timestamp": "2026-06-29T22:13:08.582Z"
+    },
+    {
+      "id": 124,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.1,
+      "timestamp": "2026-06-29T22:13:11.588Z"
+    },
+    {
+      "id": 125,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.9,
+      "timestamp": "2026-06-29T22:13:14.602Z"
+    },
+    {
+      "id": 126,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.4,
+      "timestamp": "2026-06-29T22:13:17.617Z"
+    },
+    {
+      "id": 127,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.3,
+      "timestamp": "2026-06-29T22:13:20.620Z"
+    },
+    {
+      "id": 128,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.4,
+      "timestamp": "2026-06-29T22:13:23.633Z"
+    },
+    {
+      "id": 129,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.6,
+      "timestamp": "2026-06-29T22:13:26.634Z"
+    },
+    {
+      "id": 130,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.8,
+      "timestamp": "2026-06-29T22:13:29.635Z"
+    },
+    {
+      "id": 131,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.2,
+      "timestamp": "2026-06-29T22:13:32.639Z"
+    },
+    {
+      "id": 132,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.4,
+      "timestamp": "2026-06-29T22:13:35.650Z"
+    },
+    {
+      "id": 133,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.6,
+      "timestamp": "2026-06-29T22:13:38.655Z"
+    },
+    {
+      "id": 134,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.1,
+      "timestamp": "2026-06-29T22:13:41.662Z"
+    },
+    {
+      "id": 135,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.2,
+      "timestamp": "2026-06-29T22:13:44.676Z"
+    },
+    {
+      "id": 136,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.3,
+      "timestamp": "2026-06-29T22:13:47.686Z"
+    },
+    {
+      "id": 137,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.5,
+      "timestamp": "2026-06-29T22:13:50.692Z"
+    },
+    {
+      "id": 138,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.7,
+      "timestamp": "2026-06-29T22:13:53.697Z"
+    },
+    {
+      "id": 139,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.9,
+      "timestamp": "2026-06-29T22:13:56.709Z"
+    },
+    {
+      "id": 140,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.4,
+      "timestamp": "2026-06-29T22:13:59.709Z"
+    },
+    {
+      "id": 141,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.9,
+      "timestamp": "2026-06-29T22:14:02.713Z"
+    },
+    {
+      "id": 142,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.7,
+      "timestamp": "2026-06-29T22:14:05.733Z"
+    },
+    {
+      "id": 143,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.2,
+      "timestamp": "2026-06-29T22:14:08.742Z"
+    },
+    {
+      "id": 144,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.2,
+      "timestamp": "2026-06-29T22:14:11.748Z"
+    },
+    {
+      "id": 145,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.2,
+      "timestamp": "2026-06-29T22:14:14.756Z"
+    },
+    {
+      "id": 146,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.4,
+      "timestamp": "2026-06-29T22:14:17.763Z"
+    },
+    {
+      "id": 147,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.8,
+      "timestamp": "2026-06-29T22:14:20.776Z"
+    },
+    {
+      "id": 148,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.3,
+      "timestamp": "2026-06-29T22:14:23.782Z"
+    },
+    {
+      "id": 149,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.3,
+      "timestamp": "2026-06-29T22:14:26.788Z"
+    },
+    {
+      "id": 150,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.6,
+      "timestamp": "2026-06-29T22:14:29.797Z"
+    },
+    {
+      "id": 151,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.2,
+      "timestamp": "2026-06-29T22:14:32.809Z"
+    },
+    {
+      "id": 152,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.6,
+      "timestamp": "2026-06-29T22:14:35.809Z"
+    },
+    {
+      "id": 153,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.6,
+      "timestamp": "2026-06-29T22:14:38.810Z"
+    },
+    {
+      "id": 154,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.2,
+      "timestamp": "2026-06-29T22:14:41.809Z"
+    },
+    {
+      "id": 155,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.2,
+      "timestamp": "2026-06-29T22:14:44.820Z"
+    },
+    {
+      "id": 156,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.6,
+      "timestamp": "2026-06-29T22:14:47.824Z"
+    },
+    {
+      "id": 157,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.7,
+      "timestamp": "2026-06-29T22:14:50.833Z"
+    },
+    {
+      "id": 158,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.5,
+      "timestamp": "2026-06-29T22:14:53.836Z"
+    },
+    {
+      "id": 159,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.9,
+      "timestamp": "2026-06-29T22:14:56.837Z"
+    },
+    {
+      "id": 160,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.9,
+      "timestamp": "2026-06-29T22:14:59.851Z"
+    },
+    {
+      "id": 161,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.2,
+      "timestamp": "2026-06-29T22:15:02.851Z"
+    },
+    {
+      "id": 162,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.7,
+      "timestamp": "2026-06-29T22:15:05.882Z"
+    },
+    {
+      "id": 163,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.1,
+      "timestamp": "2026-06-29T22:15:08.889Z"
+    },
+    {
+      "id": 164,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.8,
+      "timestamp": "2026-06-29T22:15:11.906Z"
+    },
+    {
+      "id": 165,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.9,
+      "timestamp": "2026-06-29T22:15:14.915Z"
+    },
+    {
+      "id": 166,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.6,
+      "timestamp": "2026-06-29T22:15:17.914Z"
+    },
+    {
+      "id": 167,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.5,
+      "timestamp": "2026-06-29T22:15:20.924Z"
+    },
+    {
+      "id": 168,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.1,
+      "timestamp": "2026-06-29T22:15:23.925Z"
+    },
+    {
+      "id": 169,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.1,
+      "timestamp": "2026-06-29T22:15:26.928Z"
+    },
+    {
+      "id": 170,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.1,
+      "timestamp": "2026-06-29T22:15:29.940Z"
+    },
+    {
+      "id": 171,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.4,
+      "timestamp": "2026-06-29T22:15:32.948Z"
+    },
+    {
+      "id": 172,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.5,
+      "timestamp": "2026-06-29T22:15:35.958Z"
+    },
+    {
+      "id": 173,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.1,
+      "timestamp": "2026-06-29T22:15:38.957Z"
+    },
+    {
+      "id": 174,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.8,
+      "timestamp": "2026-06-29T22:15:41.963Z"
+    },
+    {
+      "id": 175,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.8,
+      "timestamp": "2026-06-29T22:15:44.973Z"
+    },
+    {
+      "id": 176,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.2,
+      "timestamp": "2026-06-29T22:15:47.984Z"
+    },
+    {
+      "id": 177,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.9,
+      "timestamp": "2026-06-29T22:15:50.988Z"
+    },
+    {
+      "id": 178,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.5,
+      "timestamp": "2026-06-29T22:15:53.994Z"
+    },
+    {
+      "id": 179,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.1,
+      "timestamp": "2026-06-29T22:15:56.997Z"
+    },
+    {
+      "id": 180,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.3,
+      "timestamp": "2026-06-29T22:16:00.002Z"
+    },
+    {
+      "id": 181,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.1,
+      "timestamp": "2026-06-29T22:16:03.006Z"
+    },
+    {
+      "id": 182,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.9,
+      "timestamp": "2026-06-29T22:16:06.014Z"
+    },
+    {
+      "id": 183,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.7,
+      "timestamp": "2026-06-29T22:16:09.013Z"
+    },
+    {
+      "id": 184,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.4,
+      "timestamp": "2026-06-29T22:16:12.023Z"
+    },
+    {
+      "id": 185,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.3,
+      "timestamp": "2026-06-29T22:16:15.033Z"
+    },
+    {
+      "id": 186,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.2,
+      "timestamp": "2026-06-29T22:16:18.039Z"
+    },
+    {
+      "id": 187,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.9,
+      "timestamp": "2026-06-29T22:16:21.042Z"
+    },
+    {
+      "id": 188,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.5,
+      "timestamp": "2026-06-29T22:16:24.056Z"
+    },
+    {
+      "id": 189,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76,
+      "timestamp": "2026-06-29T22:16:27.068Z"
+    },
+    {
+      "id": 190,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.2,
+      "timestamp": "2026-06-29T22:16:30.075Z"
+    },
+    {
+      "id": 191,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.8,
+      "timestamp": "2026-06-29T22:16:33.090Z"
+    },
+    {
+      "id": 192,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.3,
+      "timestamp": "2026-06-29T22:16:36.090Z"
+    },
+    {
+      "id": 193,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.2,
+      "timestamp": "2026-06-29T22:16:39.092Z"
+    },
+    {
+      "id": 194,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.8,
+      "timestamp": "2026-06-29T22:16:42.102Z"
+    },
+    {
+      "id": 195,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.2,
+      "timestamp": "2026-06-29T22:16:45.112Z"
+    },
+    {
+      "id": 196,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.7,
+      "timestamp": "2026-06-29T22:16:48.123Z"
+    },
+    {
+      "id": 197,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.8,
+      "timestamp": "2026-06-29T22:16:51.137Z"
+    },
+    {
+      "id": 198,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.5,
+      "timestamp": "2026-06-29T22:16:54.140Z"
+    },
+    {
+      "id": 199,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.5,
+      "timestamp": "2026-06-29T22:16:57.150Z"
+    },
+    {
+      "id": 200,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.4,
+      "timestamp": "2026-06-29T22:17:00.165Z"
+    },
+    {
+      "id": 201,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.1,
+      "timestamp": "2026-06-29T22:17:03.169Z"
+    },
+    {
+      "id": 202,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.1,
+      "timestamp": "2026-06-29T22:17:06.175Z"
+    },
+    {
+      "id": 203,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.3,
+      "timestamp": "2026-06-29T22:17:09.178Z"
+    },
+    {
+      "id": 204,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.7,
+      "timestamp": "2026-06-29T22:17:12.190Z"
+    },
+    {
+      "id": 205,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.8,
+      "timestamp": "2026-06-29T22:17:15.200Z"
+    },
+    {
+      "id": 206,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.6,
+      "timestamp": "2026-06-29T22:17:18.210Z"
+    },
+    {
+      "id": 207,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.8,
+      "timestamp": "2026-06-29T22:17:21.219Z"
+    },
+    {
+      "id": 208,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.3,
+      "timestamp": "2026-06-29T22:17:24.228Z"
+    },
+    {
+      "id": 209,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.8,
+      "timestamp": "2026-06-29T22:17:27.238Z"
+    },
+    {
+      "id": 210,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.5,
+      "timestamp": "2026-06-29T22:17:30.239Z"
+    },
+    {
+      "id": 211,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.3,
+      "timestamp": "2026-06-29T22:17:33.248Z"
+    },
+    {
+      "id": 212,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.3,
+      "timestamp": "2026-06-29T22:17:36.260Z"
+    },
+    {
+      "id": 213,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.9,
+      "timestamp": "2026-06-29T22:17:39.271Z"
+    },
+    {
+      "id": 214,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.3,
+      "timestamp": "2026-06-29T22:17:42.281Z"
+    },
+    {
+      "id": 215,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66,
+      "timestamp": "2026-06-29T22:17:45.294Z"
+    },
+    {
+      "id": 216,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.7,
+      "timestamp": "2026-06-29T22:17:48.298Z"
+    },
+    {
+      "id": 217,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.4,
+      "timestamp": "2026-06-29T22:17:51.305Z"
+    },
+    {
+      "id": 218,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.5,
+      "timestamp": "2026-06-29T22:17:54.315Z"
+    },
+    {
+      "id": 219,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.5,
+      "timestamp": "2026-06-29T22:17:57.321Z"
+    },
+    {
+      "id": 220,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.1,
+      "timestamp": "2026-06-29T22:18:00.327Z"
+    },
+    {
+      "id": 221,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.1,
+      "timestamp": "2026-06-29T22:18:03.330Z"
+    },
+    {
+      "id": 222,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.7,
+      "timestamp": "2026-06-29T22:18:06.345Z"
+    },
+    {
+      "id": 223,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.6,
+      "timestamp": "2026-06-29T22:18:09.351Z"
+    },
+    {
+      "id": 224,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.3,
+      "timestamp": "2026-06-29T22:18:12.360Z"
+    },
+    {
+      "id": 225,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.9,
+      "timestamp": "2026-06-29T22:18:15.363Z"
+    },
+    {
+      "id": 226,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.1,
+      "timestamp": "2026-06-29T22:18:18.364Z"
+    },
+    {
+      "id": 227,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.6,
+      "timestamp": "2026-06-29T22:18:21.377Z"
+    },
+    {
+      "id": 228,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.5,
+      "timestamp": "2026-06-29T22:18:24.386Z"
+    },
+    {
+      "id": 229,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.5,
+      "timestamp": "2026-06-29T22:18:27.387Z"
+    },
+    {
+      "id": 230,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.6,
+      "timestamp": "2026-06-29T22:18:30.398Z"
+    },
+    {
+      "id": 231,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.8,
+      "timestamp": "2026-06-29T22:18:33.408Z"
+    },
+    {
+      "id": 232,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.6,
+      "timestamp": "2026-06-29T22:18:36.417Z"
+    },
+    {
+      "id": 233,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.9,
+      "timestamp": "2026-06-29T22:18:39.426Z"
+    },
+    {
+      "id": 234,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.8,
+      "timestamp": "2026-06-29T22:18:42.437Z"
+    },
+    {
+      "id": 235,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.1,
+      "timestamp": "2026-06-29T22:18:45.437Z"
+    },
+    {
+      "id": 236,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84,
+      "timestamp": "2026-06-29T22:18:48.443Z"
+    },
+    {
+      "id": 237,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.6,
+      "timestamp": "2026-06-29T22:18:51.446Z"
+    },
+    {
+      "id": 238,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.9,
+      "timestamp": "2026-06-29T22:18:54.449Z"
+    },
+    {
+      "id": 239,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.5,
+      "timestamp": "2026-06-29T22:18:57.462Z"
+    },
+    {
+      "id": 240,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.6,
+      "timestamp": "2026-06-29T22:19:00.464Z"
+    },
+    {
+      "id": 241,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.9,
+      "timestamp": "2026-06-29T22:19:03.475Z"
+    },
+    {
+      "id": 242,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.1,
+      "timestamp": "2026-06-29T22:19:06.495Z"
+    },
+    {
+      "id": 243,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.5,
+      "timestamp": "2026-06-29T22:19:09.492Z"
+    },
+    {
+      "id": 244,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.6,
+      "timestamp": "2026-06-29T22:19:12.498Z"
+    },
+    {
+      "id": 245,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.1,
+      "timestamp": "2026-06-29T22:19:15.503Z"
+    },
+    {
+      "id": 246,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.6,
+      "timestamp": "2026-06-29T22:19:18.513Z"
+    },
+    {
+      "id": 247,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.8,
+      "timestamp": "2026-06-29T22:19:21.510Z"
+    },
+    {
+      "id": 248,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66,
+      "timestamp": "2026-06-29T22:19:24.512Z"
+    },
+    {
+      "id": 249,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.6,
+      "timestamp": "2026-06-29T22:19:27.521Z"
+    },
+    {
+      "id": 250,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67,
+      "timestamp": "2026-06-29T22:19:30.521Z"
+    },
+    {
+      "id": 251,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.9,
+      "timestamp": "2026-06-29T22:19:33.537Z"
+    },
+    {
+      "id": 252,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.8,
+      "timestamp": "2026-06-29T22:19:36.536Z"
+    },
+    {
+      "id": 253,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.1,
+      "timestamp": "2026-06-29T22:19:39.536Z"
+    },
+    {
+      "id": 254,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82,
+      "timestamp": "2026-06-29T22:19:42.551Z"
+    },
+    {
+      "id": 255,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.3,
+      "timestamp": "2026-06-29T22:19:45.551Z"
+    },
+    {
+      "id": 256,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.6,
+      "timestamp": "2026-06-29T22:19:48.551Z"
+    },
+    {
+      "id": 257,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.8,
+      "timestamp": "2026-06-29T22:19:51.567Z"
+    },
+    {
+      "id": 258,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.7,
+      "timestamp": "2026-06-29T22:19:54.566Z"
+    },
+    {
+      "id": 259,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.6,
+      "timestamp": "2026-06-29T22:19:57.582Z"
+    },
+    {
+      "id": 260,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.3,
+      "timestamp": "2026-06-29T22:20:00.581Z"
+    },
+    {
+      "id": 261,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.7,
+      "timestamp": "2026-06-29T22:20:03.581Z"
+    },
+    {
+      "id": 262,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69,
+      "timestamp": "2026-06-29T22:20:06.603Z"
+    },
+    {
+      "id": 263,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.5,
+      "timestamp": "2026-06-29T22:20:09.600Z"
+    },
+    {
+      "id": 264,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.7,
+      "timestamp": "2026-06-29T22:20:12.600Z"
+    },
+    {
+      "id": 265,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.2,
+      "timestamp": "2026-06-29T22:20:15.615Z"
+    },
+    {
+      "id": 266,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.4,
+      "timestamp": "2026-06-29T22:20:18.615Z"
+    },
+    {
+      "id": 267,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.5,
+      "timestamp": "2026-06-29T22:20:21.615Z"
+    },
+    {
+      "id": 268,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.8,
+      "timestamp": "2026-06-29T22:20:24.630Z"
+    },
+    {
+      "id": 269,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.9,
+      "timestamp": "2026-06-29T22:20:27.630Z"
+    },
+    {
+      "id": 270,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.5,
+      "timestamp": "2026-06-29T22:20:30.630Z"
+    },
+    {
+      "id": 271,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.3,
+      "timestamp": "2026-06-29T22:20:33.645Z"
+    },
+    {
+      "id": 272,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.4,
+      "timestamp": "2026-06-29T22:20:36.645Z"
+    },
+    {
+      "id": 273,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.2,
+      "timestamp": "2026-06-29T22:20:39.645Z"
+    },
+    {
+      "id": 274,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.1,
+      "timestamp": "2026-06-29T22:20:42.660Z"
+    },
+    {
+      "id": 275,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.7,
+      "timestamp": "2026-06-29T22:20:45.660Z"
+    },
+    {
+      "id": 276,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.3,
+      "timestamp": "2026-06-29T22:20:48.660Z"
+    },
+    {
+      "id": 277,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.5,
+      "timestamp": "2026-06-29T22:20:51.675Z"
+    },
+    {
+      "id": 278,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.2,
+      "timestamp": "2026-06-29T22:20:54.675Z"
+    },
+    {
+      "id": 279,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.8,
+      "timestamp": "2026-06-29T22:20:57.675Z"
+    },
+    {
+      "id": 280,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.7,
+      "timestamp": "2026-06-29T22:21:00.690Z"
+    },
+    {
+      "id": 281,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.4,
+      "timestamp": "2026-06-29T22:21:03.690Z"
+    },
+    {
+      "id": 282,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80,
+      "timestamp": "2026-06-29T22:21:06.693Z"
+    },
+    {
+      "id": 283,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.8,
+      "timestamp": "2026-06-29T22:21:09.707Z"
+    },
+    {
+      "id": 284,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.9,
+      "timestamp": "2026-06-29T22:21:12.707Z"
+    },
+    {
+      "id": 285,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.7,
+      "timestamp": "2026-06-29T22:21:15.722Z"
+    },
+    {
+      "id": 286,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.1,
+      "timestamp": "2026-06-29T22:21:18.722Z"
+    },
+    {
+      "id": 287,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.5,
+      "timestamp": "2026-06-29T22:21:21.722Z"
+    },
+    {
+      "id": 288,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.4,
+      "timestamp": "2026-06-29T22:21:24.737Z"
+    },
+    {
+      "id": 289,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.3,
+      "timestamp": "2026-06-29T22:21:27.737Z"
+    },
+    {
+      "id": 290,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.3,
+      "timestamp": "2026-06-29T22:21:30.737Z"
+    },
+    {
+      "id": 291,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.8,
+      "timestamp": "2026-06-29T22:21:33.752Z"
+    },
+    {
+      "id": 292,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.5,
+      "timestamp": "2026-06-29T22:21:36.752Z"
+    },
+    {
+      "id": 293,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.3,
+      "timestamp": "2026-06-29T22:21:39.752Z"
+    },
+    {
+      "id": 294,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.5,
+      "timestamp": "2026-06-29T22:21:42.767Z"
+    },
+    {
+      "id": 295,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.3,
+      "timestamp": "2026-06-29T22:21:45.768Z"
+    },
+    {
+      "id": 296,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.3,
+      "timestamp": "2026-06-29T22:21:48.773Z"
+    },
+    {
+      "id": 297,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.4,
+      "timestamp": "2026-06-29T22:21:51.779Z"
+    },
+    {
+      "id": 298,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.1,
+      "timestamp": "2026-06-29T22:21:54.782Z"
+    },
+    {
+      "id": 299,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79,
+      "timestamp": "2026-06-29T22:21:57.787Z"
+    },
+    {
+      "id": 300,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.4,
+      "timestamp": "2026-06-29T22:22:00.796Z"
+    },
+    {
+      "id": 301,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.9,
+      "timestamp": "2026-06-29T22:22:03.802Z"
+    },
+    {
+      "id": 302,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.9,
+      "timestamp": "2026-06-29T22:22:06.831Z"
+    },
+    {
+      "id": 303,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.2,
+      "timestamp": "2026-06-29T22:22:09.821Z"
+    },
+    {
+      "id": 304,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.8,
+      "timestamp": "2026-06-29T22:22:12.830Z"
+    },
+    {
+      "id": 305,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.9,
+      "timestamp": "2026-06-29T22:22:15.834Z"
+    },
+    {
+      "id": 306,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.4,
+      "timestamp": "2026-06-29T22:22:18.843Z"
+    },
+    {
+      "id": 307,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.2,
+      "timestamp": "2026-06-29T22:22:21.847Z"
+    },
+    {
+      "id": 308,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.4,
+      "timestamp": "2026-06-29T22:22:24.856Z"
+    },
+    {
+      "id": 309,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.7,
+      "timestamp": "2026-06-29T22:22:27.865Z"
+    },
+    {
+      "id": 310,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.5,
+      "timestamp": "2026-06-29T22:22:30.868Z"
+    },
+    {
+      "id": 311,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.8,
+      "timestamp": "2026-06-29T22:22:33.875Z"
+    },
+    {
+      "id": 312,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.9,
+      "timestamp": "2026-06-29T22:22:36.882Z"
+    },
+    {
+      "id": 313,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.9,
+      "timestamp": "2026-06-29T22:22:39.896Z"
+    },
+    {
+      "id": 314,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69,
+      "timestamp": "2026-06-29T22:22:42.907Z"
+    },
+    {
+      "id": 315,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.7,
+      "timestamp": "2026-06-29T22:22:45.912Z"
+    },
+    {
+      "id": 316,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.6,
+      "timestamp": "2026-06-29T22:22:48.916Z"
+    },
+    {
+      "id": 317,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.4,
+      "timestamp": "2026-06-29T22:22:51.925Z"
+    },
+    {
+      "id": 318,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.7,
+      "timestamp": "2026-06-29T22:22:54.927Z"
+    },
+    {
+      "id": 319,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.7,
+      "timestamp": "2026-06-29T22:22:57.940Z"
+    },
+    {
+      "id": 320,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.5,
+      "timestamp": "2026-06-29T22:23:00.946Z"
+    },
+    {
+      "id": 321,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.5,
+      "timestamp": "2026-06-29T22:23:03.956Z"
+    },
+    {
+      "id": 322,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.2,
+      "timestamp": "2026-06-29T22:23:06.971Z"
+    },
+    {
+      "id": 323,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.6,
+      "timestamp": "2026-06-29T22:23:09.972Z"
+    },
+    {
+      "id": 324,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.4,
+      "timestamp": "2026-06-29T22:23:12.981Z"
+    },
+    {
+      "id": 325,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.4,
+      "timestamp": "2026-06-29T22:23:15.990Z"
+    },
+    {
+      "id": 326,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.1,
+      "timestamp": "2026-06-29T22:23:18.990Z"
+    },
+    {
+      "id": 327,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.9,
+      "timestamp": "2026-06-29T22:23:21.997Z"
+    },
+    {
+      "id": 328,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.4,
+      "timestamp": "2026-06-29T22:23:25.008Z"
+    },
+    {
+      "id": 329,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.5,
+      "timestamp": "2026-06-29T22:23:28.016Z"
+    },
+    {
+      "id": 330,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.1,
+      "timestamp": "2026-06-29T22:23:31.025Z"
+    },
+    {
+      "id": 331,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.4,
+      "timestamp": "2026-06-29T22:23:34.024Z"
+    },
+    {
+      "id": 332,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.4,
+      "timestamp": "2026-06-29T22:23:37.033Z"
+    },
+    {
+      "id": 333,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.7,
+      "timestamp": "2026-06-29T22:23:40.042Z"
+    },
+    {
+      "id": 334,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.9,
+      "timestamp": "2026-06-29T22:23:43.049Z"
+    },
+    {
+      "id": 335,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82,
+      "timestamp": "2026-06-29T22:23:46.061Z"
+    },
+    {
+      "id": 336,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70,
+      "timestamp": "2026-06-29T22:23:49.075Z"
+    },
+    {
+      "id": 337,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69,
+      "timestamp": "2026-06-29T22:23:52.083Z"
+    },
+    {
+      "id": 338,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.6,
+      "timestamp": "2026-06-29T22:23:55.092Z"
+    },
+    {
+      "id": 339,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.3,
+      "timestamp": "2026-06-29T22:23:58.101Z"
+    },
+    {
+      "id": 340,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78,
+      "timestamp": "2026-06-29T22:24:01.101Z"
+    },
+    {
+      "id": 341,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.1,
+      "timestamp": "2026-06-29T22:24:04.106Z"
+    },
+    {
+      "id": 342,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.6,
+      "timestamp": "2026-06-29T22:24:07.107Z"
+    },
+    {
+      "id": 343,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.8,
+      "timestamp": "2026-06-29T22:24:10.107Z"
+    },
+    {
+      "id": 344,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.1,
+      "timestamp": "2026-06-29T22:24:13.115Z"
+    },
+    {
+      "id": 345,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.6,
+      "timestamp": "2026-06-29T22:24:16.128Z"
+    },
+    {
+      "id": 346,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.4,
+      "timestamp": "2026-06-29T22:24:19.143Z"
+    },
+    {
+      "id": 347,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.9,
+      "timestamp": "2026-06-29T22:24:22.150Z"
+    },
+    {
+      "id": 348,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.8,
+      "timestamp": "2026-06-29T22:24:25.152Z"
+    },
+    {
+      "id": 349,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.2,
+      "timestamp": "2026-06-29T22:24:28.152Z"
+    },
+    {
+      "id": 350,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.2,
+      "timestamp": "2026-06-29T22:24:31.161Z"
+    },
+    {
+      "id": 351,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.7,
+      "timestamp": "2026-06-29T22:24:34.161Z"
+    },
+    {
+      "id": 352,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.7,
+      "timestamp": "2026-06-29T22:24:37.170Z"
+    },
+    {
+      "id": 353,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.9,
+      "timestamp": "2026-06-29T22:24:40.172Z"
+    },
+    {
+      "id": 354,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.9,
+      "timestamp": "2026-06-29T22:24:43.181Z"
+    },
+    {
+      "id": 355,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.1,
+      "timestamp": "2026-06-29T22:24:46.182Z"
+    },
+    {
+      "id": 356,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.9,
+      "timestamp": "2026-06-29T22:24:49.182Z"
+    },
+    {
+      "id": 357,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.9,
+      "timestamp": "2026-06-29T22:24:52.192Z"
+    },
+    {
+      "id": 358,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.6,
+      "timestamp": "2026-06-29T22:24:55.195Z"
+    },
+    {
+      "id": 359,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.2,
+      "timestamp": "2026-06-29T22:24:58.208Z"
+    },
+    {
+      "id": 360,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.8,
+      "timestamp": "2026-06-29T22:25:01.222Z"
+    },
+    {
+      "id": 361,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.3,
+      "timestamp": "2026-06-29T22:25:04.230Z"
+    },
+    {
+      "id": 362,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.9,
+      "timestamp": "2026-06-29T22:25:07.248Z"
+    },
+    {
+      "id": 363,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.7,
+      "timestamp": "2026-06-29T22:25:10.247Z"
+    },
+    {
+      "id": 364,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.4,
+      "timestamp": "2026-06-29T22:25:13.248Z"
+    },
+    {
+      "id": 365,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.8,
+      "timestamp": "2026-06-29T22:25:16.248Z"
+    },
+    {
+      "id": 366,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.1,
+      "timestamp": "2026-06-29T22:25:19.262Z"
+    },
+    {
+      "id": 367,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.2,
+      "timestamp": "2026-06-29T22:25:22.275Z"
+    },
+    {
+      "id": 368,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.4,
+      "timestamp": "2026-06-29T22:25:25.286Z"
+    },
+    {
+      "id": 369,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.9,
+      "timestamp": "2026-06-29T22:25:28.292Z"
+    },
+    {
+      "id": 370,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.9,
+      "timestamp": "2026-06-29T22:25:31.295Z"
+    },
+    {
+      "id": 371,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.4,
+      "timestamp": "2026-06-29T22:25:34.300Z"
+    },
+    {
+      "id": 372,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.9,
+      "timestamp": "2026-06-29T22:25:37.312Z"
+    },
+    {
+      "id": 373,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.1,
+      "timestamp": "2026-06-29T22:25:40.321Z"
+    },
+    {
+      "id": 374,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.2,
+      "timestamp": "2026-06-29T22:25:43.321Z"
+    },
+    {
+      "id": 375,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76,
+      "timestamp": "2026-06-29T22:25:46.336Z"
+    },
+    {
+      "id": 376,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.7,
+      "timestamp": "2026-06-29T22:25:49.336Z"
+    },
+    {
+      "id": 377,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.5,
+      "timestamp": "2026-06-29T22:25:52.339Z"
+    },
+    {
+      "id": 378,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.1,
+      "timestamp": "2026-06-29T22:25:55.351Z"
+    },
+    {
+      "id": 379,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.1,
+      "timestamp": "2026-06-29T22:25:58.357Z"
+    },
+    {
+      "id": 380,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.7,
+      "timestamp": "2026-06-29T22:26:01.371Z"
+    },
+    {
+      "id": 381,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.6,
+      "timestamp": "2026-06-29T22:26:04.371Z"
+    },
+    {
+      "id": 382,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.5,
+      "timestamp": "2026-06-29T22:26:07.387Z"
+    },
+    {
+      "id": 383,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.5,
+      "timestamp": "2026-06-29T22:26:10.388Z"
+    },
+    {
+      "id": 384,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72,
+      "timestamp": "2026-06-29T22:26:13.403Z"
+    },
+    {
+      "id": 385,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.7,
+      "timestamp": "2026-06-29T22:26:16.417Z"
+    },
+    {
+      "id": 386,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.9,
+      "timestamp": "2026-06-29T22:26:19.418Z"
+    },
+    {
+      "id": 387,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.7,
+      "timestamp": "2026-06-29T22:26:22.430Z"
+    },
+    {
+      "id": 388,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.9,
+      "timestamp": "2026-06-29T22:26:25.433Z"
+    },
+    {
+      "id": 389,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.7,
+      "timestamp": "2026-06-29T22:26:28.438Z"
+    },
+    {
+      "id": 390,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75,
+      "timestamp": "2026-06-29T22:26:31.439Z"
+    },
+    {
+      "id": 391,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.5,
+      "timestamp": "2026-06-29T22:26:34.447Z"
+    },
+    {
+      "id": 392,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.8,
+      "timestamp": "2026-06-29T22:26:37.449Z"
+    },
+    {
+      "id": 393,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77,
+      "timestamp": "2026-06-29T22:26:40.449Z"
+    },
+    {
+      "id": 394,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.1,
+      "timestamp": "2026-06-29T22:26:43.449Z"
+    },
+    {
+      "id": 395,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.6,
+      "timestamp": "2026-06-29T22:26:46.455Z"
+    },
+    {
+      "id": 396,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.1,
+      "timestamp": "2026-06-29T22:26:49.464Z"
+    },
+    {
+      "id": 397,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.4,
+      "timestamp": "2026-06-29T22:26:52.472Z"
+    },
+    {
+      "id": 398,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.2,
+      "timestamp": "2026-06-29T22:26:55.475Z"
+    },
+    {
+      "id": 399,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.9,
+      "timestamp": "2026-06-29T22:26:58.480Z"
+    },
+    {
+      "id": 400,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.7,
+      "timestamp": "2026-06-29T22:27:01.490Z"
+    },
+    {
+      "id": 401,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.9,
+      "timestamp": "2026-06-29T22:27:04.505Z"
+    },
+    {
+      "id": 402,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.3,
+      "timestamp": "2026-06-29T22:27:07.526Z"
+    },
+    {
+      "id": 403,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.3,
+      "timestamp": "2026-06-29T22:27:10.533Z"
+    },
+    {
+      "id": 404,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.1,
+      "timestamp": "2026-06-29T22:27:13.538Z"
+    },
+    {
+      "id": 405,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.9,
+      "timestamp": "2026-06-29T22:27:16.545Z"
+    },
+    {
+      "id": 406,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.2,
+      "timestamp": "2026-06-29T22:27:19.554Z"
+    },
+    {
+      "id": 407,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.8,
+      "timestamp": "2026-06-29T22:27:22.560Z"
+    },
+    {
+      "id": 408,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.6,
+      "timestamp": "2026-06-29T22:27:25.561Z"
+    },
+    {
+      "id": 409,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.9,
+      "timestamp": "2026-06-29T22:27:28.570Z"
+    },
+    {
+      "id": 410,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.3,
+      "timestamp": "2026-06-29T22:27:31.579Z"
+    },
+    {
+      "id": 411,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.1,
+      "timestamp": "2026-06-29T22:27:34.594Z"
+    },
+    {
+      "id": 412,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.1,
+      "timestamp": "2026-06-29T22:27:37.601Z"
+    },
+    {
+      "id": 413,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.6,
+      "timestamp": "2026-06-29T22:27:40.614Z"
+    },
+    {
+      "id": 414,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.8,
+      "timestamp": "2026-06-29T22:27:43.619Z"
+    },
+    {
+      "id": 415,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.3,
+      "timestamp": "2026-06-29T22:27:46.630Z"
+    },
+    {
+      "id": 416,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.6,
+      "timestamp": "2026-06-29T22:27:49.639Z"
+    },
+    {
+      "id": 417,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.1,
+      "timestamp": "2026-06-29T22:27:52.647Z"
+    },
+    {
+      "id": 418,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.6,
+      "timestamp": "2026-06-29T22:27:55.658Z"
+    },
+    {
+      "id": 419,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.8,
+      "timestamp": "2026-06-29T22:27:58.659Z"
+    },
+    {
+      "id": 420,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.8,
+      "timestamp": "2026-06-29T22:28:01.659Z"
+    },
+    {
+      "id": 421,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.6,
+      "timestamp": "2026-06-29T22:28:04.660Z"
+    },
+    {
+      "id": 422,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66,
+      "timestamp": "2026-06-29T22:28:07.664Z"
+    },
+    {
+      "id": 423,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.9,
+      "timestamp": "2026-06-29T22:28:10.658Z"
+    },
+    {
+      "id": 424,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.8,
+      "timestamp": "2026-06-29T22:28:13.659Z"
+    },
+    {
+      "id": 425,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.8,
+      "timestamp": "2026-06-29T22:28:16.659Z"
+    },
+    {
+      "id": 426,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.4,
+      "timestamp": "2026-06-29T22:28:19.670Z"
+    },
+    {
+      "id": 427,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.1,
+      "timestamp": "2026-06-29T22:28:22.675Z"
+    },
+    {
+      "id": 428,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.8,
+      "timestamp": "2026-06-29T22:28:25.683Z"
+    },
+    {
+      "id": 429,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.2,
+      "timestamp": "2026-06-29T22:28:28.693Z"
+    },
+    {
+      "id": 430,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.7,
+      "timestamp": "2026-06-29T22:28:31.696Z"
+    },
+    {
+      "id": 431,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.7,
+      "timestamp": "2026-06-29T22:28:34.697Z"
+    },
+    {
+      "id": 432,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.9,
+      "timestamp": "2026-06-29T22:28:37.710Z"
+    },
+    {
+      "id": 433,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.8,
+      "timestamp": "2026-06-29T22:28:40.711Z"
+    },
+    {
+      "id": 434,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.4,
+      "timestamp": "2026-06-29T22:28:43.711Z"
+    },
+    {
+      "id": 435,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.5,
+      "timestamp": "2026-06-29T22:28:46.720Z"
+    },
+    {
+      "id": 436,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.4,
+      "timestamp": "2026-06-29T22:28:49.721Z"
+    },
+    {
+      "id": 437,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.2,
+      "timestamp": "2026-06-29T22:28:52.723Z"
+    },
+    {
+      "id": 438,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.6,
+      "timestamp": "2026-06-29T22:28:55.730Z"
+    },
+    {
+      "id": 439,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.7,
+      "timestamp": "2026-06-29T22:28:58.736Z"
+    },
+    {
+      "id": 440,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.3,
+      "timestamp": "2026-06-29T22:29:01.740Z"
+    },
+    {
+      "id": 441,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.1,
+      "timestamp": "2026-06-29T22:29:04.748Z"
+    },
+    {
+      "id": 442,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76,
+      "timestamp": "2026-06-29T22:29:07.754Z"
+    },
+    {
+      "id": 443,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.8,
+      "timestamp": "2026-06-29T22:29:10.760Z"
+    },
+    {
+      "id": 444,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.7,
+      "timestamp": "2026-06-29T22:29:13.767Z"
+    },
+    {
+      "id": 445,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.6,
+      "timestamp": "2026-06-29T22:29:16.776Z"
+    },
+    {
+      "id": 446,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.9,
+      "timestamp": "2026-06-29T22:29:19.776Z"
+    },
+    {
+      "id": 447,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.1,
+      "timestamp": "2026-06-29T22:29:22.786Z"
+    },
+    {
+      "id": 448,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.4,
+      "timestamp": "2026-06-29T22:29:25.797Z"
+    },
+    {
+      "id": 449,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75,
+      "timestamp": "2026-06-29T22:29:28.804Z"
+    },
+    {
+      "id": 450,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.9,
+      "timestamp": "2026-06-29T22:29:31.818Z"
+    },
+    {
+      "id": 451,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.7,
+      "timestamp": "2026-06-29T22:29:34.821Z"
+    },
+    {
+      "id": 452,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.2,
+      "timestamp": "2026-06-29T22:29:37.821Z"
+    },
+    {
+      "id": 453,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.2,
+      "timestamp": "2026-06-29T22:29:40.828Z"
+    },
+    {
+      "id": 454,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73,
+      "timestamp": "2026-06-29T22:29:43.841Z"
+    },
+    {
+      "id": 455,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.8,
+      "timestamp": "2026-06-29T22:29:46.848Z"
+    },
+    {
+      "id": 456,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.5,
+      "timestamp": "2026-06-29T22:29:49.857Z"
+    },
+    {
+      "id": 457,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.2,
+      "timestamp": "2026-06-29T22:29:52.864Z"
+    },
+    {
+      "id": 458,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.8,
+      "timestamp": "2026-06-29T22:29:55.864Z"
+    },
+    {
+      "id": 459,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.9,
+      "timestamp": "2026-06-29T22:29:58.864Z"
+    },
+    {
+      "id": 460,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.5,
+      "timestamp": "2026-06-29T22:30:01.872Z"
+    },
+    {
+      "id": 461,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.9,
+      "timestamp": "2026-06-29T22:30:04.886Z"
+    },
+    {
+      "id": 462,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.9,
+      "timestamp": "2026-06-29T22:30:07.901Z"
+    },
+    {
+      "id": 463,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83,
+      "timestamp": "2026-06-29T22:30:10.903Z"
+    },
+    {
+      "id": 464,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.9,
+      "timestamp": "2026-06-29T22:30:13.911Z"
+    },
+    {
+      "id": 465,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.3,
+      "timestamp": "2026-06-29T22:30:16.915Z"
+    },
+    {
+      "id": 466,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.3,
+      "timestamp": "2026-06-29T22:30:19.915Z"
+    },
+    {
+      "id": 467,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.6,
+      "timestamp": "2026-06-29T22:30:22.929Z"
+    },
+    {
+      "id": 468,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.2,
+      "timestamp": "2026-06-29T22:30:25.930Z"
+    },
+    {
+      "id": 469,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.7,
+      "timestamp": "2026-06-29T22:30:28.935Z"
+    },
+    {
+      "id": 470,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.8,
+      "timestamp": "2026-06-29T22:30:31.946Z"
+    },
+    {
+      "id": 471,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.2,
+      "timestamp": "2026-06-29T22:30:34.949Z"
+    },
+    {
+      "id": 472,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72,
+      "timestamp": "2026-06-29T22:30:37.962Z"
+    },
+    {
+      "id": 473,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.7,
+      "timestamp": "2026-06-29T22:30:40.975Z"
+    },
+    {
+      "id": 474,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.1,
+      "timestamp": "2026-06-29T22:30:43.977Z"
+    },
+    {
+      "id": 475,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.7,
+      "timestamp": "2026-06-29T22:30:46.990Z"
+    },
+    {
+      "id": 476,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.5,
+      "timestamp": "2026-06-29T22:30:49.999Z"
+    },
+    {
+      "id": 477,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.4,
+      "timestamp": "2026-06-29T22:30:53.007Z"
+    },
+    {
+      "id": 478,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.5,
+      "timestamp": "2026-06-29T22:30:56.015Z"
+    },
+    {
+      "id": 479,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.3,
+      "timestamp": "2026-06-29T22:30:59.024Z"
+    },
+    {
+      "id": 480,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.1,
+      "timestamp": "2026-06-29T22:31:02.032Z"
+    },
+    {
+      "id": 481,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.1,
+      "timestamp": "2026-06-29T22:31:05.044Z"
+    },
+    {
+      "id": 482,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.3,
+      "timestamp": "2026-06-29T22:31:08.062Z"
+    },
+    {
+      "id": 483,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.8,
+      "timestamp": "2026-06-29T22:31:11.063Z"
+    },
+    {
+      "id": 484,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.3,
+      "timestamp": "2026-06-29T22:31:14.070Z"
+    },
+    {
+      "id": 485,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.1,
+      "timestamp": "2026-06-29T22:31:17.085Z"
+    },
+    {
+      "id": 486,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.9,
+      "timestamp": "2026-06-29T22:31:20.089Z"
+    },
+    {
+      "id": 487,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.4,
+      "timestamp": "2026-06-29T22:31:23.096Z"
+    },
+    {
+      "id": 488,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66,
+      "timestamp": "2026-06-29T22:31:26.104Z"
+    },
+    {
+      "id": 489,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68,
+      "timestamp": "2026-06-29T22:31:29.112Z"
+    },
+    {
+      "id": 490,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.1,
+      "timestamp": "2026-06-29T22:31:32.112Z"
+    },
+    {
+      "id": 491,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.7,
+      "timestamp": "2026-06-29T22:31:35.120Z"
+    },
+    {
+      "id": 492,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.4,
+      "timestamp": "2026-06-29T22:31:38.128Z"
+    },
+    {
+      "id": 493,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.1,
+      "timestamp": "2026-06-29T22:31:41.141Z"
+    },
+    {
+      "id": 494,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72,
+      "timestamp": "2026-06-29T22:31:44.149Z"
+    },
+    {
+      "id": 495,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69,
+      "timestamp": "2026-06-29T22:31:47.161Z"
+    },
+    {
+      "id": 496,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.7,
+      "timestamp": "2026-06-29T22:31:50.168Z"
+    },
+    {
+      "id": 497,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.8,
+      "timestamp": "2026-06-29T22:31:53.176Z"
+    },
+    {
+      "id": 498,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.2,
+      "timestamp": "2026-06-29T22:31:56.185Z"
+    },
+    {
+      "id": 499,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.2,
+      "timestamp": "2026-06-29T22:31:59.194Z"
+    },
+    {
+      "id": 500,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.9,
+      "timestamp": "2026-06-29T22:32:02.194Z"
+    },
+    {
+      "id": 501,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.4,
+      "timestamp": "2026-06-29T22:32:05.207Z"
+    },
+    {
+      "id": 502,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.1,
+      "timestamp": "2026-06-29T22:32:08.220Z"
+    },
+    {
+      "id": 503,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.8,
+      "timestamp": "2026-06-29T22:32:11.215Z"
+    },
+    {
+      "id": 504,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.5,
+      "timestamp": "2026-06-29T22:32:14.227Z"
+    },
+    {
+      "id": 505,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.4,
+      "timestamp": "2026-06-29T22:32:17.239Z"
+    },
+    {
+      "id": 506,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.6,
+      "timestamp": "2026-06-29T22:32:20.246Z"
+    },
+    {
+      "id": 507,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.2,
+      "timestamp": "2026-06-29T22:32:23.250Z"
+    },
+    {
+      "id": 508,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73,
+      "timestamp": "2026-06-29T22:32:26.258Z"
+    },
+    {
+      "id": 509,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.6,
+      "timestamp": "2026-06-29T22:32:29.265Z"
+    },
+    {
+      "id": 510,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.7,
+      "timestamp": "2026-06-29T22:32:32.279Z"
+    },
+    {
+      "id": 511,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.3,
+      "timestamp": "2026-06-29T22:32:35.288Z"
+    },
+    {
+      "id": 512,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.2,
+      "timestamp": "2026-06-29T22:32:38.296Z"
+    },
+    {
+      "id": 513,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.4,
+      "timestamp": "2026-06-29T22:32:41.296Z"
+    },
+    {
+      "id": 514,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.1,
+      "timestamp": "2026-06-29T22:32:44.300Z"
+    },
+    {
+      "id": 515,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.4,
+      "timestamp": "2026-06-29T22:32:47.312Z"
+    },
+    {
+      "id": 516,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.1,
+      "timestamp": "2026-06-29T22:32:50.321Z"
+    },
+    {
+      "id": 517,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.2,
+      "timestamp": "2026-06-29T22:32:53.325Z"
+    },
+    {
+      "id": 518,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.7,
+      "timestamp": "2026-06-29T22:32:56.333Z"
+    },
+    {
+      "id": 519,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.7,
+      "timestamp": "2026-06-29T22:32:59.338Z"
+    },
+    {
+      "id": 520,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.5,
+      "timestamp": "2026-06-29T22:33:02.346Z"
+    },
+    {
+      "id": 521,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.2,
+      "timestamp": "2026-06-29T22:33:05.362Z"
+    },
+    {
+      "id": 522,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.7,
+      "timestamp": "2026-06-29T22:33:08.374Z"
+    },
+    {
+      "id": 523,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.3,
+      "timestamp": "2026-06-29T22:33:11.380Z"
+    },
+    {
+      "id": 524,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.8,
+      "timestamp": "2026-06-29T22:33:14.387Z"
+    },
+    {
+      "id": 525,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.8,
+      "timestamp": "2026-06-29T22:33:17.389Z"
+    },
+    {
+      "id": 526,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.9,
+      "timestamp": "2026-06-29T22:33:20.394Z"
+    },
+    {
+      "id": 527,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.3,
+      "timestamp": "2026-06-29T22:33:23.409Z"
+    },
+    {
+      "id": 528,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.5,
+      "timestamp": "2026-06-29T22:33:26.416Z"
+    },
+    {
+      "id": 529,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.4,
+      "timestamp": "2026-06-29T22:33:29.419Z"
+    },
+    {
+      "id": 530,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.7,
+      "timestamp": "2026-06-29T22:33:32.435Z"
+    },
+    {
+      "id": 531,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.1,
+      "timestamp": "2026-06-29T22:33:35.435Z"
+    },
+    {
+      "id": 532,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.9,
+      "timestamp": "2026-06-29T22:33:38.435Z"
+    },
+    {
+      "id": 533,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.1,
+      "timestamp": "2026-06-29T22:33:41.437Z"
+    },
+    {
+      "id": 534,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.2,
+      "timestamp": "2026-06-29T22:33:44.451Z"
+    },
+    {
+      "id": 535,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.9,
+      "timestamp": "2026-06-29T22:33:47.451Z"
+    },
+    {
+      "id": 536,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.9,
+      "timestamp": "2026-06-29T22:33:50.458Z"
+    },
+    {
+      "id": 537,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.3,
+      "timestamp": "2026-06-29T22:33:53.457Z"
+    },
+    {
+      "id": 538,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.1,
+      "timestamp": "2026-06-29T22:33:56.466Z"
+    },
+    {
+      "id": 539,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.5,
+      "timestamp": "2026-06-29T22:33:59.475Z"
+    },
+    {
+      "id": 540,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.4,
+      "timestamp": "2026-06-29T22:34:02.479Z"
+    },
+    {
+      "id": 541,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.8,
+      "timestamp": "2026-06-29T22:34:05.492Z"
+    },
+    {
+      "id": 542,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.1,
+      "timestamp": "2026-06-29T22:34:08.504Z"
+    },
+    {
+      "id": 543,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.8,
+      "timestamp": "2026-06-29T22:34:11.505Z"
+    },
+    {
+      "id": 544,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74,
+      "timestamp": "2026-06-29T22:34:14.513Z"
+    },
+    {
+      "id": 545,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.9,
+      "timestamp": "2026-06-29T22:34:17.521Z"
+    },
+    {
+      "id": 546,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.3,
+      "timestamp": "2026-06-29T22:34:20.526Z"
+    },
+    {
+      "id": 547,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.5,
+      "timestamp": "2026-06-29T22:34:23.528Z"
+    },
+    {
+      "id": 548,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76,
+      "timestamp": "2026-06-29T22:34:26.528Z"
+    },
+    {
+      "id": 549,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.2,
+      "timestamp": "2026-06-29T22:34:29.529Z"
+    },
+    {
+      "id": 550,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.1,
+      "timestamp": "2026-06-29T22:34:32.531Z"
+    },
+    {
+      "id": 551,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.7,
+      "timestamp": "2026-06-29T22:34:35.539Z"
+    },
+    {
+      "id": 552,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.7,
+      "timestamp": "2026-06-29T22:34:38.550Z"
+    },
+    {
+      "id": 553,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.4,
+      "timestamp": "2026-06-29T22:34:41.558Z"
+    },
+    {
+      "id": 554,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.2,
+      "timestamp": "2026-06-29T22:34:44.572Z"
+    },
+    {
+      "id": 555,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71,
+      "timestamp": "2026-06-29T22:34:47.587Z"
+    },
+    {
+      "id": 556,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.8,
+      "timestamp": "2026-06-29T22:34:50.598Z"
+    },
+    {
+      "id": 557,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.2,
+      "timestamp": "2026-06-29T22:34:53.602Z"
+    },
+    {
+      "id": 558,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.4,
+      "timestamp": "2026-06-29T22:34:56.606Z"
+    },
+    {
+      "id": 559,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.3,
+      "timestamp": "2026-06-29T22:34:59.610Z"
+    },
+    {
+      "id": 560,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.6,
+      "timestamp": "2026-06-29T22:35:02.617Z"
+    },
+    {
+      "id": 561,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.3,
+      "timestamp": "2026-06-29T22:35:05.620Z"
+    },
+    {
+      "id": 562,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.9,
+      "timestamp": "2026-06-29T22:35:08.628Z"
+    },
+    {
+      "id": 563,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.9,
+      "timestamp": "2026-06-29T22:35:11.629Z"
+    },
+    {
+      "id": 564,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.8,
+      "timestamp": "2026-06-29T22:35:14.639Z"
+    },
+    {
+      "id": 565,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.3,
+      "timestamp": "2026-06-29T22:35:17.638Z"
+    },
+    {
+      "id": 566,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.4,
+      "timestamp": "2026-06-29T22:35:20.640Z"
+    },
+    {
+      "id": 567,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.6,
+      "timestamp": "2026-06-29T22:35:23.649Z"
+    },
+    {
+      "id": 568,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.5,
+      "timestamp": "2026-06-29T22:35:26.657Z"
+    },
+    {
+      "id": 569,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.8,
+      "timestamp": "2026-06-29T22:35:29.661Z"
+    },
+    {
+      "id": 570,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.2,
+      "timestamp": "2026-06-29T22:35:32.661Z"
+    },
+    {
+      "id": 571,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.2,
+      "timestamp": "2026-06-29T22:35:35.665Z"
+    },
+    {
+      "id": 572,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.6,
+      "timestamp": "2026-06-29T22:35:38.673Z"
+    },
+    {
+      "id": 573,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.9,
+      "timestamp": "2026-06-29T22:35:41.680Z"
+    },
+    {
+      "id": 574,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.1,
+      "timestamp": "2026-06-29T22:35:44.682Z"
+    },
+    {
+      "id": 575,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.3,
+      "timestamp": "2026-06-29T22:35:47.692Z"
+    },
+    {
+      "id": 576,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65,
+      "timestamp": "2026-06-29T22:35:50.700Z"
+    },
+    {
+      "id": 577,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76,
+      "timestamp": "2026-06-29T22:35:53.708Z"
+    },
+    {
+      "id": 578,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.2,
+      "timestamp": "2026-06-29T22:35:56.715Z"
+    },
+    {
+      "id": 579,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.3,
+      "timestamp": "2026-06-29T22:35:59.729Z"
+    },
+    {
+      "id": 580,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.6,
+      "timestamp": "2026-06-29T22:36:02.729Z"
+    },
+    {
+      "id": 581,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.9,
+      "timestamp": "2026-06-29T22:36:05.728Z"
+    },
+    {
+      "id": 582,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84,
+      "timestamp": "2026-06-29T22:36:08.741Z"
+    },
+    {
+      "id": 583,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83,
+      "timestamp": "2026-06-29T22:36:11.747Z"
+    },
+    {
+      "id": 584,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.3,
+      "timestamp": "2026-06-29T22:36:14.761Z"
+    },
+    {
+      "id": 585,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.6,
+      "timestamp": "2026-06-29T22:36:17.762Z"
+    },
+    {
+      "id": 586,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84,
+      "timestamp": "2026-06-29T22:36:20.763Z"
+    },
+    {
+      "id": 587,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.7,
+      "timestamp": "2026-06-29T22:36:23.772Z"
+    },
+    {
+      "id": 588,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.5,
+      "timestamp": "2026-06-29T22:36:26.773Z"
+    },
+    {
+      "id": 589,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.5,
+      "timestamp": "2026-06-29T22:36:29.773Z"
+    },
+    {
+      "id": 590,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.2,
+      "timestamp": "2026-06-29T22:36:32.787Z"
+    },
+    {
+      "id": 591,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.7,
+      "timestamp": "2026-06-29T22:36:35.794Z"
+    },
+    {
+      "id": 592,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.3,
+      "timestamp": "2026-06-29T22:36:38.800Z"
+    },
+    {
+      "id": 593,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.8,
+      "timestamp": "2026-06-29T22:36:41.809Z"
+    },
+    {
+      "id": 594,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.5,
+      "timestamp": "2026-06-29T22:36:44.819Z"
+    },
+    {
+      "id": 595,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.1,
+      "timestamp": "2026-06-29T22:36:47.825Z"
+    },
+    {
+      "id": 596,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.3,
+      "timestamp": "2026-06-29T22:36:50.838Z"
+    },
+    {
+      "id": 597,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.1,
+      "timestamp": "2026-06-29T22:36:53.852Z"
+    },
+    {
+      "id": 598,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.6,
+      "timestamp": "2026-06-29T22:36:56.859Z"
+    },
+    {
+      "id": 599,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.3,
+      "timestamp": "2026-06-29T22:36:59.861Z"
+    },
+    {
+      "id": 600,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.6,
+      "timestamp": "2026-06-29T22:37:02.870Z"
+    },
+    {
+      "id": 601,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81,
+      "timestamp": "2026-06-29T22:37:05.878Z"
+    },
+    {
+      "id": 602,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.5,
+      "timestamp": "2026-06-29T22:37:08.899Z"
+    },
+    {
+      "id": 603,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.3,
+      "timestamp": "2026-06-29T22:37:11.902Z"
+    },
+    {
+      "id": 604,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.3,
+      "timestamp": "2026-06-29T22:37:14.910Z"
+    },
+    {
+      "id": 605,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.1,
+      "timestamp": "2026-06-29T22:37:17.911Z"
+    },
+    {
+      "id": 606,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.6,
+      "timestamp": "2026-06-29T22:37:20.915Z"
+    },
+    {
+      "id": 607,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.2,
+      "timestamp": "2026-06-29T22:37:23.926Z"
+    },
+    {
+      "id": 608,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.7,
+      "timestamp": "2026-06-29T22:37:26.935Z"
+    },
+    {
+      "id": 609,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.9,
+      "timestamp": "2026-06-29T22:37:29.935Z"
+    },
+    {
+      "id": 610,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.2,
+      "timestamp": "2026-06-29T22:37:32.939Z"
+    },
+    {
+      "id": 611,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.2,
+      "timestamp": "2026-06-29T22:37:35.940Z"
+    },
+    {
+      "id": 612,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.5,
+      "timestamp": "2026-06-29T22:37:38.942Z"
+    },
+    {
+      "id": 613,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.2,
+      "timestamp": "2026-06-29T22:37:41.951Z"
+    },
+    {
+      "id": 614,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.5,
+      "timestamp": "2026-06-29T22:37:44.959Z"
+    },
+    {
+      "id": 615,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.5,
+      "timestamp": "2026-06-29T22:37:47.960Z"
+    },
+    {
+      "id": 616,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.1,
+      "timestamp": "2026-06-29T22:37:50.958Z"
+    },
+    {
+      "id": 617,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66,
+      "timestamp": "2026-06-29T22:37:53.961Z"
+    },
+    {
+      "id": 618,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.9,
+      "timestamp": "2026-06-29T22:37:56.971Z"
+    },
+    {
+      "id": 619,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.4,
+      "timestamp": "2026-06-29T22:37:59.976Z"
+    },
+    {
+      "id": 620,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77,
+      "timestamp": "2026-06-29T22:38:02.976Z"
+    },
+    {
+      "id": 621,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69,
+      "timestamp": "2026-06-29T22:38:05.973Z"
+    },
+    {
+      "id": 622,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.5,
+      "timestamp": "2026-06-29T22:38:08.993Z"
+    },
+    {
+      "id": 623,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.5,
+      "timestamp": "2026-06-29T22:38:11.993Z"
+    },
+    {
+      "id": 624,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.3,
+      "timestamp": "2026-06-29T22:38:15.010Z"
+    },
+    {
+      "id": 625,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.7,
+      "timestamp": "2026-06-29T22:38:18.022Z"
+    },
+    {
+      "id": 626,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.3,
+      "timestamp": "2026-06-29T22:38:21.031Z"
+    },
+    {
+      "id": 627,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.7,
+      "timestamp": "2026-06-29T22:38:24.035Z"
+    },
+    {
+      "id": 628,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.4,
+      "timestamp": "2026-06-29T22:38:27.043Z"
+    },
+    {
+      "id": 629,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.5,
+      "timestamp": "2026-06-29T22:38:30.054Z"
+    },
+    {
+      "id": 630,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.1,
+      "timestamp": "2026-06-29T22:38:33.061Z"
+    },
+    {
+      "id": 631,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.5,
+      "timestamp": "2026-06-29T22:38:36.069Z"
+    },
+    {
+      "id": 632,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.7,
+      "timestamp": "2026-06-29T22:38:39.081Z"
+    },
+    {
+      "id": 633,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.5,
+      "timestamp": "2026-06-29T22:38:42.094Z"
+    },
+    {
+      "id": 634,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.6,
+      "timestamp": "2026-06-29T22:38:45.101Z"
+    },
+    {
+      "id": 635,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.9,
+      "timestamp": "2026-06-29T22:38:48.109Z"
+    },
+    {
+      "id": 636,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84,
+      "timestamp": "2026-06-29T22:38:51.114Z"
+    },
+    {
+      "id": 637,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.6,
+      "timestamp": "2026-06-29T22:38:54.116Z"
+    },
+    {
+      "id": 638,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.1,
+      "timestamp": "2026-06-29T22:38:57.126Z"
+    },
+    {
+      "id": 639,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.4,
+      "timestamp": "2026-06-29T22:39:00.130Z"
+    },
+    {
+      "id": 640,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.6,
+      "timestamp": "2026-06-29T22:39:03.128Z"
+    },
+    {
+      "id": 641,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.8,
+      "timestamp": "2026-06-29T22:39:06.133Z"
+    },
+    {
+      "id": 642,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.2,
+      "timestamp": "2026-06-29T22:39:09.139Z"
+    },
+    {
+      "id": 643,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.2,
+      "timestamp": "2026-06-29T22:39:12.140Z"
+    },
+    {
+      "id": 644,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.1,
+      "timestamp": "2026-06-29T22:39:15.154Z"
+    },
+    {
+      "id": 645,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.4,
+      "timestamp": "2026-06-29T22:39:18.165Z"
+    },
+    {
+      "id": 646,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.6,
+      "timestamp": "2026-06-29T22:39:21.169Z"
+    },
+    {
+      "id": 647,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.6,
+      "timestamp": "2026-06-29T22:39:24.179Z"
+    },
+    {
+      "id": 648,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79,
+      "timestamp": "2026-06-29T22:39:27.191Z"
+    },
+    {
+      "id": 649,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.8,
+      "timestamp": "2026-06-29T22:39:30.192Z"
+    },
+    {
+      "id": 650,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.4,
+      "timestamp": "2026-06-29T22:39:33.200Z"
+    },
+    {
+      "id": 651,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.9,
+      "timestamp": "2026-06-29T22:39:36.211Z"
+    },
+    {
+      "id": 652,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.2,
+      "timestamp": "2026-06-29T22:39:39.217Z"
+    },
+    {
+      "id": 653,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.5,
+      "timestamp": "2026-06-29T22:39:42.219Z"
+    },
+    {
+      "id": 654,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73,
+      "timestamp": "2026-06-29T22:39:45.221Z"
+    },
+    {
+      "id": 655,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 70.7,
+      "timestamp": "2026-06-29T22:39:48.231Z"
+    },
+    {
+      "id": 656,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.8,
+      "timestamp": "2026-06-29T22:39:51.246Z"
+    },
+    {
+      "id": 657,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.9,
+      "timestamp": "2026-06-29T22:39:54.245Z"
+    },
+    {
+      "id": 658,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.3,
+      "timestamp": "2026-06-29T22:39:57.245Z"
+    },
+    {
+      "id": 659,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75,
+      "timestamp": "2026-06-29T22:40:00.247Z"
+    },
+    {
+      "id": 660,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.9,
+      "timestamp": "2026-06-29T22:40:03.253Z"
+    },
+    {
+      "id": 661,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 74.9,
+      "timestamp": "2026-06-29T22:40:06.255Z"
+    },
+    {
+      "id": 662,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72,
+      "timestamp": "2026-06-29T22:40:09.263Z"
+    },
+    {
+      "id": 663,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.3,
+      "timestamp": "2026-06-29T22:40:12.272Z"
+    },
+    {
+      "id": 664,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 68.4,
+      "timestamp": "2026-06-29T22:40:15.280Z"
+    },
+    {
+      "id": 665,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.5,
+      "timestamp": "2026-06-29T22:40:18.287Z"
+    },
+    {
+      "id": 666,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.9,
+      "timestamp": "2026-06-29T22:40:21.289Z"
+    },
+    {
+      "id": 667,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67,
+      "timestamp": "2026-06-29T22:40:24.302Z"
+    },
+    {
+      "id": 668,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.5,
+      "timestamp": "2026-06-29T22:40:27.307Z"
+    },
+    {
+      "id": 669,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.2,
+      "timestamp": "2026-06-29T22:40:30.319Z"
+    },
+    {
+      "id": 670,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.4,
+      "timestamp": "2026-06-29T22:40:33.326Z"
+    },
+    {
+      "id": 671,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.5,
+      "timestamp": "2026-06-29T22:40:36.334Z"
+    },
+    {
+      "id": 672,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.2,
+      "timestamp": "2026-06-29T22:40:39.346Z"
+    },
+    {
+      "id": 673,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.2,
+      "timestamp": "2026-06-29T22:40:42.346Z"
+    },
+    {
+      "id": 674,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 78.7,
+      "timestamp": "2026-06-29T22:40:45.363Z"
+    },
+    {
+      "id": 675,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.4,
+      "timestamp": "2026-06-29T22:40:48.368Z"
+    },
+    {
+      "id": 676,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.2,
+      "timestamp": "2026-06-29T22:40:51.375Z"
+    },
+    {
+      "id": 677,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.2,
+      "timestamp": "2026-06-29T22:40:54.391Z"
+    },
+    {
+      "id": 678,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.6,
+      "timestamp": "2026-06-29T22:40:57.405Z"
+    },
+    {
+      "id": 679,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.6,
+      "timestamp": "2026-06-29T22:41:00.411Z"
+    },
+    {
+      "id": 680,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.8,
+      "timestamp": "2026-06-29T22:41:03.415Z"
+    },
+    {
+      "id": 681,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.1,
+      "timestamp": "2026-06-29T22:41:06.420Z"
+    },
+    {
+      "id": 682,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.8,
+      "timestamp": "2026-06-29T22:41:09.438Z"
+    },
+    {
+      "id": 683,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.2,
+      "timestamp": "2026-06-29T22:41:12.448Z"
+    },
+    {
+      "id": 684,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.3,
+      "timestamp": "2026-06-29T22:41:15.456Z"
+    },
+    {
+      "id": 685,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.5,
+      "timestamp": "2026-06-29T22:41:18.465Z"
+    },
+    {
+      "id": 686,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.2,
+      "timestamp": "2026-06-29T22:41:21.471Z"
+    },
+    {
+      "id": 687,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.5,
+      "timestamp": "2026-06-29T22:41:24.487Z"
+    },
+    {
+      "id": 688,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.5,
+      "timestamp": "2026-06-29T22:41:27.498Z"
+    },
+    {
+      "id": 689,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.2,
+      "timestamp": "2026-06-29T22:41:30.511Z"
+    },
+    {
+      "id": 690,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77,
+      "timestamp": "2026-06-29T22:41:33.516Z"
+    },
+    {
+      "id": 691,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.4,
+      "timestamp": "2026-06-29T22:41:36.529Z"
+    },
+    {
+      "id": 692,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 83.2,
+      "timestamp": "2026-06-29T22:41:39.541Z"
+    },
+    {
+      "id": 693,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.1,
+      "timestamp": "2026-06-29T22:41:42.543Z"
+    },
+    {
+      "id": 694,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.2,
+      "timestamp": "2026-06-29T22:41:45.542Z"
+    },
+    {
+      "id": 695,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.5,
+      "timestamp": "2026-06-29T22:41:48.547Z"
+    },
+    {
+      "id": 696,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73,
+      "timestamp": "2026-06-29T22:41:51.555Z"
+    },
+    {
+      "id": 697,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69,
+      "timestamp": "2026-06-29T22:41:54.557Z"
+    },
+    {
+      "id": 698,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.7,
+      "timestamp": "2026-06-29T22:41:57.560Z"
+    },
+    {
+      "id": 699,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 72.2,
+      "timestamp": "2026-06-29T22:42:00.574Z"
+    },
+    {
+      "id": 700,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 65.2,
+      "timestamp": "2026-06-29T22:42:03.575Z"
+    },
+    {
+      "id": 701,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.5,
+      "timestamp": "2026-06-29T22:42:06.585Z"
+    },
+    {
+      "id": 702,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.2,
+      "timestamp": "2026-06-29T22:42:09.587Z"
+    },
+    {
+      "id": 703,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.2,
+      "timestamp": "2026-06-29T22:42:12.589Z"
+    },
+    {
+      "id": 704,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.4,
+      "timestamp": "2026-06-29T22:42:15.599Z"
+    },
+    {
+      "id": 705,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.7,
+      "timestamp": "2026-06-29T22:42:18.604Z"
+    },
+    {
+      "id": 706,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.6,
+      "timestamp": "2026-06-29T22:42:21.604Z"
+    },
+    {
+      "id": 707,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.5,
+      "timestamp": "2026-06-29T22:42:24.604Z"
+    },
+    {
+      "id": 708,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 76.1,
+      "timestamp": "2026-06-29T22:42:27.614Z"
+    },
+    {
+      "id": 709,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.4,
+      "timestamp": "2026-06-29T22:42:30.617Z"
+    },
+    {
+      "id": 710,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 67.4,
+      "timestamp": "2026-06-29T22:42:33.626Z"
+    },
+    {
+      "id": 711,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.4,
+      "timestamp": "2026-06-29T22:42:36.634Z"
+    },
+    {
+      "id": 712,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.1,
+      "timestamp": "2026-06-29T22:42:39.638Z"
+    },
+    {
+      "id": 713,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.4,
+      "timestamp": "2026-06-29T22:42:42.642Z"
+    },
+    {
+      "id": 714,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 66.7,
+      "timestamp": "2026-06-29T22:42:45.646Z"
+    },
+    {
+      "id": 715,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.1,
+      "timestamp": "2026-06-29T22:42:48.652Z"
+    },
+    {
+      "id": 716,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.4,
+      "timestamp": "2026-06-29T22:42:51.660Z"
+    },
+    {
+      "id": 717,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 69.4,
+      "timestamp": "2026-06-29T22:42:54.670Z"
+    },
+    {
+      "id": 718,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77.5,
+      "timestamp": "2026-06-29T22:42:57.673Z"
+    },
+    {
+      "id": 719,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 84.6,
+      "timestamp": "2026-06-29T22:43:00.679Z"
+    },
+    {
+      "id": 720,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 71.3,
+      "timestamp": "2026-06-29T22:43:03.679Z"
+    },
+    {
+      "id": 721,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.1,
+      "timestamp": "2026-06-29T22:43:06.690Z"
+    },
+    {
+      "id": 722,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 77,
+      "timestamp": "2026-06-29T22:43:09.714Z"
+    },
+    {
+      "id": 723,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 73.5,
+      "timestamp": "2026-06-29T22:43:12.712Z"
+    },
+    {
+      "id": 724,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 82.2,
+      "timestamp": "2026-06-29T22:43:15.730Z"
+    },
+    {
+      "id": 725,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.6,
+      "timestamp": "2026-06-29T22:43:18.740Z"
+    },
+    {
+      "id": 726,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 81.4,
+      "timestamp": "2026-06-29T22:43:21.741Z"
+    },
+    {
+      "id": 727,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 79.1,
+      "timestamp": "2026-06-29T22:43:24.743Z"
+    },
+    {
+      "id": 728,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 80.8,
+      "timestamp": "2026-06-29T22:43:27.751Z"
+    },
+    {
+      "id": 729,
+      "sensor_id": "Sensor_Virtual_99",
+      "temperatura": 75.3,
+      "timestamp": "2026-06-29T22:43:30.754Z"
+    }
+  ],
+  "alertas": [
+    {
+      "id": 1,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:08:58.991Z"
+    },
+    {
+      "id": 2,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:09:14.015Z"
+    },
+    {
+      "id": 3,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:15:50.988Z"
+    },
+    {
+      "id": 4,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:17:57.322Z"
+    },
+    {
+      "id": 5,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:18:42.437Z"
+    },
+    {
+      "id": 6,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:23:34.024Z"
+    },
+    {
+      "id": 7,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:24:40.172Z"
+    },
+    {
+      "id": 8,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:25:25.286Z"
+    },
+    {
+      "id": 9,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:27:19.554Z"
+    },
+    {
+      "id": 10,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:29:16.776Z"
+    },
+    {
+      "id": 11,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:32:14.227Z"
+    },
+    {
+      "id": 12,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:36:11.747Z"
+    },
+    {
+      "id": 13,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:36:44.820Z"
+    },
+    {
+      "id": 14,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:41:21.471Z"
+    },
+    {
+      "id": 15,
+      "sensor_id": "Sensor_Virtual_99",
+      "mensaje": "Alerta Critica: Sensor Sensor_Virtual_99 supero los 80C por 3 lecturas consecutivas.",
+      "timestamp": "2026-06-29T22:43:21.741Z"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Industrial IoT</title>
+    <style>
+        body { font-family: 'Segoe UI', system-ui, sans-serif; background-color: #1e1e24; color: #e0e0e0; padding: 20px; margin: 0; }
+        .wrapper { max-width: 1100px; margin: 0 auto; }
+        header { text-align: center; padding: 20px 0; border-bottom: 1px solid #2d2d38; }
+        h1 { color: #00adb5; margin: 0; }
+        
+        /* Banner de Alerta Crítica intermitente */
+        .alert-banner { display: none; background-color: #ff2e63; color: white; padding: 15px; text-align: center; font-weight: bold; font-size: 18px; border-radius: 5px; margin: 20px 0; animation: parpadeo 1.5s infinite; }
+        @keyframes parpadeo { 0% { opacity: 1; } 50% { opacity: 0.4; } 100% { opacity: 1; } }
+
+        .grid { display: grid; grid-template-columns: 1fr 2fr; gap: 20px; margin-top: 20px; }
+        .panel { background: #25252f; border-radius: 8px; padding: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); }
+        h2 { font-size: 18px; color: #00adb5; margin-top: 0; border-bottom: 1px solid #2d2d38; padding-bottom: 10px; }
+        
+        /* Formulario Sensor Real */
+        .form-group { display: flex; flex-direction: column; gap: 10px; margin-bottom: 15px; }
+        label { font-size: 14px; color: #aaaaaa; }
+        input { padding: 10px; background: #32323f; border: 1px solid #454555; border-radius: 4px; color: white; font-size: 15px; }
+        input:focus { border-color: #00adb5; outline: none; }
+        button { background: #00adb5; color: #1e1e24; border: none; padding: 12px; border-radius: 4px; font-weight: bold; cursor: pointer; font-size: 15px; }
+        button:hover { background: #00fff5; }
+
+        /* Tarjetas de Sensores Activos */
+        .grid-sensores { display: grid; grid-template-columns: 1fr; gap: 10px; }
+        .sensor-card { background: #32323f; padding: 15px; border-radius: 6px; display: flex; justify-content: space-between; align-items: center; border-left: 4px solid #00adb5; }
+        .sensor-card.critico { border-left-color: #ff2e63; }
+        .temp-display { font-size: 24px; font-weight: bold; }
+
+        /* Tabla de historial */
+        .table-container { max-height: 400px; overflow-y: auto; }
+        table { width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; }
+        th, td { padding: 12px; border-bottom: 1px solid #2d2d38; }
+        th { background: #1e1e24; color: #aaaaaa; }
+        .badge-critico { background: #ff2e63; color: white; padding: 2px 6px; border-radius: 3px; font-size: 12px; }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <header>
+        <h1>Monitoreo Industrial IoT</h1>
+        <p>Modulo de control de telemetria en tiempo real</p>
+    </header>
+
+    <div id="alertaGeneral" class="alert-banner">ALERTA CRITICA DETECTADA EN LA PLANTA</div>
+
+    <div class="grid">
+        <div>
+            <div class="panel" style="margin-bottom: 20px;">
+                <h2>Simular / Enviar Datos de Sensor Real</h2>
+                <div class="form-group">
+                    <label>ID del Sensor</label>
+                    <input type="text" id="sensorIdInput" placeholder="Ej. Sensor_Caldera_01">
+                </div>
+                <div class="form-group">
+                    <label>Temperatura Actual (°C)</label>
+                    <input type="number" id="sensorTempInput" placeholder="Ej. 75.5" step="0.1">
+                </div>
+                <button id="btnEnviarLectura">Enviar Lectura Real</button>
+            </div>
+
+            <div class="panel">
+                <h2>Sensores En Linea (Ultimo Valor)</h2>
+                <div id="contenedorTarjetas" class="grid-sensores">
+                    </div>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h2>Transmision de Datos en Tiempo Real (Log)</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Sensor</th>
+                            <th>Temperatura</th>
+                            <th>Hora del Evento</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaLogBody">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const HOST = 'http://localhost:3000';
+    const sensoresEstado = {}; // Guardará el último valor conocido de cada sensor
+
+    // 1. Cargar el historial acumulado en el archivo al abrir la página
+    async function inicializarDashboard() {
+        try {
+            const res = await fetch(`${HOST}/api/telemetria/historial`);
+            const db = await res.json();
+            
+            // Reconstruir el estado visual con lo que ya habia en la base de datos
+            db.lecturas.forEach(l => actualizarEstructuraDatos(l));
+            
+            if (db.alertas.length > 0) {
+                document.getElementById('alertaGeneral').style.display = 'block';
+            }
+
+            // Pintar las lecturas en la tabla de log (ultimas 20)
+            db.lecturas.slice(-20).reverse().forEach(l => renderizarFilaTabla(l));
+            renderizarTarjetas();
+        } catch(e) {
+            console.error("Error cargando el historial inicial", e);
+        }
+    }
+
+    // 2. Conectarse al Canal de Datos en Tiempo Real nativo (SSE)
+    function conectarCanalTiempoReal() {
+        const eventSource = new EventSource(`${HOST}/api/telemetria/stream`);
+
+        eventSource.onmessage = function(event) {
+            const data = JSON.parse(event.data);
+            const { lectura, alerta } = data;
+
+            // Variar datos en la interfaz de forma reactiva e inmediata
+            actualizarEstructuraDatos(lectura);
+            renderizarFilaTabla(lectura, true);
+            renderizarTarjetas();
+
+            if (alerta) {
+                document.getElementById('alertaGeneral').style.display = 'block';
+                document.getElementById('alertaGeneral').innerText = alerta.mensaje;
+            }
+        };
+
+        eventSource.onerror = function() {
+            console.log("Reconectando al canal de datos...");
+        };
+    }
+
+    function actualizarEstructuraDatos(lectura) {
+        sensoresEstado[lectura.sensor_id] = {
+            temperatura: lectura.temperatura,
+            timestamp: lectura.timestamp,
+            critico: lectura.temperatura > 80
+        };
+    }
+
+    function renderizarTarjetas() {
+        const contenedor = document.getElementById('contenedorTarjetas');
+        contenedor.innerHTML = '';
+        
+        for (const [id, datos] of Object.entries(sensoresEstado)) {
+            const claseCritica = datos.critico ? 'critico' : '';
+            contenedor.innerHTML += `
+                <div class="sensor-card ${claseCritica}">
+                    <div>
+                        <strong style="color: #fff;">${id}</strong><br>
+                        <small style="color: #888;">${new Date(datos.timestamp).toLocaleTimeString()}</small>
+                    </div>
+                    <div class="temp-display" style="color: ${datos.critico ? '#ff2e63' : '#00adb5'}">${datos.temperatura}°C</div>
+                </div>
+            `;
+        }
+    }
+
+    function renderizarFilaTabla(l, insertarAlInicio = false) {
+        const tbody = document.getElementById('tablaLogBody');
+        const hora = new Date(l.timestamp).toLocaleTimeString();
+        const esCritico = l.temperatura > 80;
+        
+        const filaHtml = `
+            <tr>
+                <td><strong>${l.sensor_id}</strong></td>
+                <td style="color: ${esCritico ? '#ff2e63' : '#ffffff'}">${l.temperatura}°C</td>
+                <td>${hora}</td>
+                <td>${esCritico ? '<span class="badge-critico">Peligro</span>' : '<span style="color:#00adb5">Normal</span>'}</td>
+            </tr>
+        `;
+
+        if (insertarAlInicio) {
+            tbody.insertAdjacentHTML('afterbegin', filaHtml);
+        } else {
+            tbody.innerHTML += filaHtml;
+        }
+    }
+
+    // 3. Registrar entrada desde el formulario (Sensor Real de Planta)
+    document.getElementById('btnEnviarLectura').addEventListener('click', async () => {
+        const idInput = document.getElementById('sensorIdInput');
+        const tempInput = document.getElementById('sensorTempInput');
+
+        const sensor_id = idInput.value.trim();
+        const temperatura = parseFloat(tempInput.value);
+
+        if (!sensor_id || isNaN(temperatura)) return alert("Complete los datos del sensor real");
+
+        // Hacemos el POST nativo simulando el envio de hardware real hacia el backend
+        await fetch(`${HOST}/api/telemetria/lectura`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ sensor_id, temperatura })
+        });
+
+        tempInput.value = '';
+    });
+
+    // Encendido de motores
+    inicializarDashboard().then(() => conectarCanalTiempoReal());
+</script>
+</body>
+</html>
